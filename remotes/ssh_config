@@ -8,12 +8,12 @@ Host *
 Host db1
    HostName db1.hpc.lsu.edu
    User lts
-   PreferredAuthentications publickey
+   #PreferredAuthentications publickey
 
 Host mike
    HostName mike.hpc.lsu.edu
    User lts
-   PreferredAuthentications publickey
+   #PreferredAuthentications publickey
 
 Host smic
    HostName smic.hpc.lsu.edu
@@ -24,7 +24,7 @@ Host smic
 Host qbd
    HostName qbd.loni.org
    User lts
-   PreferredAuthentications publickey
+   #PreferredAuthentications publickey
    
 # CCT Machines
 Host bounce
@@ -54,6 +54,11 @@ Host rostam
 
 Host frontera
     hostname login1.frontera.tacc.utexas.edu
+    User lsanches
+    PreferredAuthentications keyboard-interactive
+
+Host stampede3
+    hostname stampede3.tacc.utexas.edu
     User lsanches
     PreferredAuthentications keyboard-interactive
 
@@ -111,6 +116,7 @@ Host symmetry
 Host dtai
     hostname dtai-login.delta.ncsa.illinois.edu
     user ltimotheosanches
+    PasswordAuthentication yes
 
 Host delta
     hostname login.delta.ncsa.illinois.edu
