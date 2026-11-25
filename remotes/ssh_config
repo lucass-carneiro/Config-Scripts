@@ -62,6 +62,11 @@ Host stampede3
     User lsanches
     PreferredAuthentications keyboard-interactive
 
+Host vista
+    hostname vista.tacc.utexas.edu
+    User lsanches
+    PreferredAuthentications keyboard-interactive
+
 # Argonne machines
 
 Host aurora
