@@ -47,8 +47,9 @@ Host mel5
 
 Host rostam
     hostname rostam.cct.lsu.edu
-    ProxyJump bounce
     User lsanches
+    PubkeyAuthentication no
+    PreferredAuthentications keyboard-interactive
 
 # TACC machines
 
